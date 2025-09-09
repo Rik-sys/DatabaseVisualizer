@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|c:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\databasevisualizer\\databasevisualizer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|solutionrelative:databasevisualizer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\databasevisualizer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|solutionrelative:databasevisualizer\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\databasevisualizer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|solutionrelative:databasevisualizer\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\databasevisualizer\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3F830229-473D-4905-B646-AE4F41B0F230}|DatabaseVisualizer\\DatabaseVisualizer.csproj|solutionrelative:databasevisualizer\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Program.cs",
+              "RelativeDocumentMoniker": "DatabaseVisualizer\\Program.cs",
+              "ToolTip": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Program.cs",
+              "RelativeToolTip": "DatabaseVisualizer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T22:15:27.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Form1.cs",
+              "RelativeDocumentMoniker": "DatabaseVisualizer\\Form1.cs",
+              "ToolTip": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Form1.cs",
+              "RelativeToolTip": "DatabaseVisualizer\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T22:15:11.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "DatabaseVisualizer\\Form1.Designer.cs",
+              "ToolTip": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Form1.Designer.cs",
+              "RelativeToolTip": "DatabaseVisualizer\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T22:14:56.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Form1.cs",
+              "RelativeDocumentMoniker": "DatabaseVisualizer\\Form1.cs",
+              "ToolTip": "C:\\\u05E8\u05D0\u05E9\u05D9-\u05E8\u05D9\u05E7\u05D9\\DatabaseVisualizer\\DatabaseVisualizer\\Form1.cs [Design]",
+              "RelativeToolTip": "DatabaseVisualizer\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-08T22:12:16.078Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 66,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
