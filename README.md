@@ -1,5 +1,5 @@
-**AdventureWorks Database Visualizer
-**A sleek database schema visualization tool
+AdventureWorks Database Visualizer
+A sleek database schema visualization tool
 What it does?
 
 Visualizes ALL database entities and their relationships
